@@ -6,7 +6,7 @@ export default {
     if (url.pathname === "/") {
       return Response.json({
         success: true,
-        name: "Noxarys Service",
+        name: "Service",
         status: "online"
       });
     }
