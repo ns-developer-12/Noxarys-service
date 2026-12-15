@@ -1,1 +1,19 @@
-start for coding...
+{
+  "enabled": true,
+  "season_id": "season_01",
+  "name": "فصل اول",
+  "event": {
+    "enabled": true,
+    "title": "رویداد زمستانی",
+    "description": "تم جدید زمستانی رسید!",
+    "banner_url": "",
+    "theme": "winter"
+  },
+  "update": {
+    "version": "1.3.3",
+    "available": false,
+    "force": false,
+    "zip_url": "",
+    "changelog": "بهبود عملکرد و اضافه شدن تم جدید"
+  }
+}
