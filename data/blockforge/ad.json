@@ -1,26 +1,16 @@
-
 {
+  "version": 1,
+  "min_watch_seconds": 5,
+  "force_close_disconnects_vpn": true,
   "ads": [
     {
-      "enabled": true,
-      "title": "چنل تلگرام ما سر بزنید",
-      "description": "اخبار ها ، برنامه ها و پروژه های ما در چنل تلگرام گذاشته میشود !",
-      "url": "https://t.me/ns_developer_12",
-      "button": "عضویت"
-    },
-    {
-      "enabled": true,
-      "title": "وب سایت ما",
-      "description": "وب سایت ما سر بزنید و از ماد های مختلف ماینکرافت بهره مند شوید !",
-      "url": "https://ns-developer-12.github.io/blockforge/",
-      "button": "ورود به وب سایت ما"
-    },
-   {
-      "enabled": true,
-      "title": "چنل روبیکای ناکساریس",
-      "description": "چنل رسمی تیم ما سر بزنید !",
-      "url": "https://rubika.ir/noxarys",
-      "button": "ورود به وب سایت ما"
+      "id": "ns_ad_1",
+      "title": "سرورهای پرسرعت بدون محدودیت",
+      "subtitle": "با NS VPN Premium بدون تبلیغ و قطعی وصل شوید",
+      "logo_url": "https://raw.githubusercontent.com/ns-developer-12/Noxarys-service/main/assets/ns-logo.png",
+      "cta_text": "مشاهده پیشنهاد",
+      "click_url": "https://github.com/ns-developer-12/ns-vpn",
+      "duration_sec": 5
     }
   ]
 }
