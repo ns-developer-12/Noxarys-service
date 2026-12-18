@@ -1,1 +1,5 @@
-start
+{
+  "phones": ["", ""],
+  "emails": [""],
+  "codes": ["", ""]
+}
