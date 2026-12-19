@@ -7,15 +7,15 @@
   "download_url": "https://cdn.steadylink.io/a/e593e455-253c-4c82-88e4-75eefb473bee",
   "downloads": [
     {
+      "label": "VORTEX 0.14.0 (coming soon)",
+      "url": "",
+      "size": "Unpublished",
+      "sha256": "put-the-real-checksum-here"
+    },
+    {
       "label": "VORTEX 0.13.1 (zip)",
       "url": "https://cdn.steadylink.io/a/e593e455-253c-4c82-88e4-75eefb473bee",
       "size": "96.1 kB",
-      "sha256": "put-the-real-checksum-here"
-    },
-{
-      "label": "VORTEX 0.14.0 (zip)",
-      "url": "",
-      "size": "",
       "sha256": "put-the-real-checksum-here"
     }
   ],
