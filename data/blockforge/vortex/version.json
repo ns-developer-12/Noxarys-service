@@ -4,12 +4,18 @@
   "released": "2026-12-19",
   "status": "stable",
   "python": "3.10+",
-  "download_url": "https://github.com/ns-developer-12/Noxarys-service",
+  "download_url": "https://cdn.steadylink.io/a/e593e455-253c-4c82-88e4-75eefb473bee",
   "downloads": [
     {
-      "label": "VORTEX source (zip)",
+      "label": "VORTEX 0.13.1 (zip)",
       "url": "https://cdn.steadylink.io/a/e593e455-253c-4c82-88e4-75eefb473bee",
       "size": "96.1 kB",
+      "sha256": "put-the-real-checksum-here"
+    },
+{
+      "label": "VORTEX 0.14.0 (zip)",
+      "url": "",
+      "size": "",
       "sha256": "put-the-real-checksum-here"
     }
   ],
