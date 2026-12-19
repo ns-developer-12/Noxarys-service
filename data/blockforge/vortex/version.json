@@ -1,1 +1,24 @@
-start
+{
+  "product": "VORTEX",
+  "latest": "0.13.1",
+  "released": "2026-12-19",
+  "status": "stable",
+  "python": "3.10+",
+  "download_url": "https://github.com/ns-developer-12/Noxarys-service",
+  "downloads": [
+    {
+      "label": "VORTEX source (zip)",
+      "url": "https://example.com/vortex-0.13.1.zip",
+      "size": "1.2 MB",
+      "sha256": "put-the-real-checksum-here"
+    }
+  ],
+  "changelog": [
+    { "version": "0.13.1", "date": "2026-12-19", "changes": ["First change", "Second change"] },
+    { "version": "0.13.0", "date": "2026-12-01", "changes": ["Older change"] }
+  ],
+  "versions": [
+    { "version": "0.13.1", "date": "2026-12-19", "status": "stable" },
+    { "version": "0.13.0", "date": "2026-12-01", "status": "stable" }
+  ]
+}
