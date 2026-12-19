@@ -15,6 +15,6 @@ export const news = [
     summary: "Release announcement.",
     tags: ["release"],
     urgent: false,
-    url: "https://example.com/release"
+    url: ""
   }
 ];
