@@ -1,12 +1,12 @@
 export const news = [
   {
     id: 1,
-    title: "Urgent: example notice",
-    date: "2026-12-18",
-    summary: "Short text shown on cards and in the banner.",
+    title: "Join our Telegram channel.",
+    date: "2026-12-19",
+    summary: "Support us by subscribing to our Telegram channel.",
     tags: ["security", "notice"],
     urgent: true,
-    url: "https://example.com/notice"
+    url: "https://t.me/ns_developer_12"
   },
   {
     id: 2,
