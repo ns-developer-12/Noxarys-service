@@ -5,6 +5,7 @@
       "name": "BlockForge",
       "packageName": "com.example.blockforge",
       "developer": {
+        "id": "",
         "name": "",
         "verified": false,
         "description": ""
@@ -12,7 +13,6 @@
       "description": "",
       "category": "ابزارها",
       "rating": null,
-      "ratingCount": null,
       "icon": "",
       "screenshots": [],
       "earlyAccess": false,
@@ -37,7 +37,9 @@
         "releaseNotes": [],
         "fileSize": 0,
         "mandatory": false
-      }
+      },
+      "type": "app",
+      "banner": ""
     }
   ]
 }
