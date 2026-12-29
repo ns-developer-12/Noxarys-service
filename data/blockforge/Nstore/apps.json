@@ -1,16 +1,15 @@
 {
   "apps": [
     {
-      "id": "demo-app-001",
-      "name": "نمونه برنامه",
+      "id": "blockforge",
+      "name": "BlockForge",
+      "packageName": "com.example.blockforge",
       "developer": {
-        "name": "توسعه‌دهنده نمونه",
+        "name": "",
         "verified": false,
-        "email": "",
-        "website": "",
-        "description": "این رکورد فقط برای آزمایش ساختار JSON است."
+        "description": ""
       },
-      "description": "این یک رکورد نمونه است. توضیحات واقعی برنامه را جایگزین کنید.",
+      "description": "",
       "category": "ابزارها",
       "rating": null,
       "ratingCount": null,
@@ -21,7 +20,24 @@
       "version": "",
       "updatedAt": "",
       "size": "",
-      "downloadUrl": ""
+      "downloadUrl": "",
+      "update": {
+        "enabled": false,
+        "type": "zip",
+        "latestVersion": "",
+        "latestVersionCode": 0,
+        "zipUrl": "",
+        "zipSha256": "",
+        "apkPath": "",
+        "apkSha256": "",
+        "packageName": "com.example.blockforge",
+        "versionName": "",
+        "versionCode": 0,
+        "minSdk": 29,
+        "releaseNotes": [],
+        "fileSize": 0,
+        "mandatory": false
+      }
     }
   ]
 }
