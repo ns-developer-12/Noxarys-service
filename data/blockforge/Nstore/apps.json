@@ -1,1 +1,27 @@
-get start
+{
+  "apps": [
+    {
+      "id": "demo-app-001",
+      "name": "نمونه برنامه",
+      "developer": {
+        "name": "توسعه‌دهنده نمونه",
+        "verified": false,
+        "email": "",
+        "website": "",
+        "description": "این رکورد فقط برای آزمایش ساختار JSON است."
+      },
+      "description": "این یک رکورد نمونه است. توضیحات واقعی برنامه را جایگزین کنید.",
+      "category": "ابزارها",
+      "rating": null,
+      "ratingCount": null,
+      "icon": "",
+      "screenshots": [],
+      "earlyAccess": false,
+      "securityStatus": "Unknown",
+      "version": "",
+      "updatedAt": "",
+      "size": "",
+      "downloadUrl": ""
+    }
+  ]
+}
