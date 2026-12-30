@@ -1,11 +1,22 @@
 {
  "apps": [
   {
+   "ageRating": "۳+",
+   "ageReasons": [
+    "محتوای مناسب این رده",
+    "بدون خرید درون‌برنامه‌ای"
+   ],
+   "badges": [
+    "امن‌ترین"
+   ],
+   "video": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
    "id": "rocketrun",
    "name": "RocketRun",
    "packageName": "com.example.rocketrun",
    "developer": {
     "id": "testdev0",
+    "logo": "https://picsum.photos/seed/dev0/128",
+    "color": "#1b5e20",
     "name": "Noxarys",
     "verified": true,
     "description": "سازنده آزمایشی"
@@ -18,7 +29,7 @@
    "screenshots": [
     "https://picsum.photos/seed/rocketrun0/360/640",
     "https://picsum.photos/seed/rocketrun1/360/640",
-    "https://picsum.photos/seed/rocketrun2/360/640"
+    "https://picsum.photos/seed/rocketrunw/640/360"
    ],
    "earlyAccess": false,
    "securityStatus": "تست",
@@ -42,11 +53,22 @@
    }
   },
   {
+   "ageRating": "۷+",
+   "ageReasons": [
+    "محتوای مناسب این رده",
+    "بدون خرید درون‌برنامه‌ای"
+   ],
+   "badges": [
+    "باکیفیت‌ترین"
+   ],
+   "video": "",
    "id": "puzzlebox",
    "name": "PuzzleBox",
    "packageName": "com.example.puzzlebox",
    "developer": {
     "id": "testdev1",
+    "logo": "https://picsum.photos/seed/dev1/128",
+    "color": "#0d47a1",
     "name": "BlueCat",
     "verified": false,
     "description": "سازنده آزمایشی"
@@ -59,7 +81,7 @@
    "screenshots": [
     "https://picsum.photos/seed/puzzlebox0/360/640",
     "https://picsum.photos/seed/puzzlebox1/360/640",
-    "https://picsum.photos/seed/puzzlebox2/360/640"
+    "https://picsum.photos/seed/puzzleboxw/640/360"
    ],
    "earlyAccess": false,
    "securityStatus": "تست",
@@ -83,11 +105,22 @@
    }
   },
   {
+   "ageRating": "۱۲+",
+   "ageReasons": [
+    "محتوای مناسب این رده",
+    "بدون خرید درون‌برنامه‌ای"
+   ],
+   "badges": [
+    "پرطرفدار"
+   ],
+   "video": "",
    "id": "speedcar",
    "name": "SpeedCar",
    "packageName": "com.example.speedcar",
    "developer": {
     "id": "testdev2",
+    "logo": "https://picsum.photos/seed/dev2/128",
+    "color": "#4a148c",
     "name": "Pars Studio",
     "verified": false,
     "description": "سازنده آزمایشی"
@@ -100,7 +133,7 @@
    "screenshots": [
     "https://picsum.photos/seed/speedcar0/360/640",
     "https://picsum.photos/seed/speedcar1/360/640",
-    "https://picsum.photos/seed/speedcar2/360/640"
+    "https://picsum.photos/seed/speedcarw/640/360"
    ],
    "earlyAccess": false,
    "securityStatus": "تست",
@@ -124,11 +157,22 @@
    }
   },
   {
+   "ageRating": "۳+",
+   "ageReasons": [
+    "محتوای مناسب این رده",
+    "بدون خرید درون‌برنامه‌ای"
+   ],
+   "badges": [
+    "امن‌ترین"
+   ],
+   "video": "",
    "id": "farmland",
    "name": "FarmLand",
    "packageName": "com.example.farmland",
    "developer": {
     "id": "testdev0",
+    "logo": "https://picsum.photos/seed/dev0/128",
+    "color": "#1b5e20",
     "name": "Noxarys",
     "verified": true,
     "description": "سازنده آزمایشی"
@@ -141,7 +185,7 @@
    "screenshots": [
     "https://picsum.photos/seed/farmland0/360/640",
     "https://picsum.photos/seed/farmland1/360/640",
-    "https://picsum.photos/seed/farmland2/360/640"
+    "https://picsum.photos/seed/farmlandw/640/360"
    ],
    "earlyAccess": true,
    "securityStatus": "تست",
@@ -165,11 +209,22 @@
    }
   },
   {
+   "ageRating": "۷+",
+   "ageReasons": [
+    "محتوای مناسب این رده",
+    "بدون خرید درون‌برنامه‌ای"
+   ],
+   "badges": [
+    "باکیفیت‌ترین"
+   ],
+   "video": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
    "id": "chessking",
    "name": "ChessKing",
    "packageName": "com.example.chessking",
    "developer": {
     "id": "testdev1",
+    "logo": "https://picsum.photos/seed/dev1/128",
+    "color": "#0d47a1",
     "name": "BlueCat",
     "verified": false,
     "description": "سازنده آزمایشی"
@@ -182,7 +237,7 @@
    "screenshots": [
     "https://picsum.photos/seed/chessking0/360/640",
     "https://picsum.photos/seed/chessking1/360/640",
-    "https://picsum.photos/seed/chessking2/360/640"
+    "https://picsum.photos/seed/chesskingw/640/360"
    ],
    "earlyAccess": false,
    "securityStatus": "تست",
@@ -206,11 +261,22 @@
    }
   },
   {
+   "ageRating": "۱۲+",
+   "ageReasons": [
+    "محتوای مناسب این رده",
+    "بدون خرید درون‌برنامه‌ای"
+   ],
+   "badges": [
+    "پرطرفدار"
+   ],
+   "video": "",
    "id": "notely",
    "name": "Notely",
    "packageName": "com.example.notely",
    "developer": {
     "id": "testdev2",
+    "logo": "https://picsum.photos/seed/dev2/128",
+    "color": "#4a148c",
     "name": "Pars Studio",
     "verified": false,
     "description": "سازنده آزمایشی"
@@ -223,7 +289,7 @@
    "screenshots": [
     "https://picsum.photos/seed/notely0/360/640",
     "https://picsum.photos/seed/notely1/360/640",
-    "https://picsum.photos/seed/notely2/360/640"
+    "https://picsum.photos/seed/notelyw/640/360"
    ],
    "earlyAccess": false,
    "securityStatus": "تست",
@@ -247,11 +313,22 @@
    }
   },
   {
+   "ageRating": "۳+",
+   "ageReasons": [
+    "محتوای مناسب این رده",
+    "بدون خرید درون‌برنامه‌ای"
+   ],
+   "badges": [
+    "امن‌ترین"
+   ],
+   "video": "",
    "id": "photofun",
    "name": "PhotoFun",
    "packageName": "com.example.photofun",
    "developer": {
     "id": "testdev0",
+    "logo": "https://picsum.photos/seed/dev0/128",
+    "color": "#1b5e20",
     "name": "Noxarys",
     "verified": true,
     "description": "سازنده آزمایشی"
@@ -264,7 +341,7 @@
    "screenshots": [
     "https://picsum.photos/seed/photofun0/360/640",
     "https://picsum.photos/seed/photofun1/360/640",
-    "https://picsum.photos/seed/photofun2/360/640"
+    "https://picsum.photos/seed/photofunw/640/360"
    ],
    "earlyAccess": false,
    "securityStatus": "تست",
@@ -288,11 +365,22 @@
    }
   },
   {
+   "ageRating": "۷+",
+   "ageReasons": [
+    "محتوای مناسب این رده",
+    "بدون خرید درون‌برنامه‌ای"
+   ],
+   "badges": [
+    "باکیفیت‌ترین"
+   ],
+   "video": "",
    "id": "musicwave",
    "name": "MusicWave",
    "packageName": "com.example.musicwave",
    "developer": {
     "id": "testdev1",
+    "logo": "https://picsum.photos/seed/dev1/128",
+    "color": "#0d47a1",
     "name": "BlueCat",
     "verified": false,
     "description": "سازنده آزمایشی"
@@ -305,7 +393,7 @@
    "screenshots": [
     "https://picsum.photos/seed/musicwave0/360/640",
     "https://picsum.photos/seed/musicwave1/360/640",
-    "https://picsum.photos/seed/musicwave2/360/640"
+    "https://picsum.photos/seed/musicwavew/640/360"
    ],
    "earlyAccess": false,
    "securityStatus": "تست",
@@ -329,11 +417,22 @@
    }
   },
   {
+   "ageRating": "۱۲+",
+   "ageReasons": [
+    "محتوای مناسب این رده",
+    "بدون خرید درون‌برنامه‌ای"
+   ],
+   "badges": [
+    "پرطرفدار"
+   ],
+   "video": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
    "id": "weathernow",
    "name": "WeatherNow",
    "packageName": "com.example.weathernow",
    "developer": {
     "id": "testdev2",
+    "logo": "https://picsum.photos/seed/dev2/128",
+    "color": "#4a148c",
     "name": "Pars Studio",
     "verified": false,
     "description": "سازنده آزمایشی"
@@ -346,7 +445,7 @@
    "screenshots": [
     "https://picsum.photos/seed/weathernow0/360/640",
     "https://picsum.photos/seed/weathernow1/360/640",
-    "https://picsum.photos/seed/weathernow2/360/640"
+    "https://picsum.photos/seed/weathernoww/640/360"
    ],
    "earlyAccess": false,
    "securityStatus": "تست",
@@ -370,11 +469,22 @@
    }
   },
   {
+   "ageRating": "۳+",
+   "ageReasons": [
+    "محتوای مناسب این رده",
+    "بدون خرید درون‌برنامه‌ای"
+   ],
+   "badges": [
+    "امن‌ترین"
+   ],
+   "video": "",
    "id": "studymate",
    "name": "StudyMate",
    "packageName": "com.example.studymate",
    "developer": {
     "id": "testdev0",
+    "logo": "https://picsum.photos/seed/dev0/128",
+    "color": "#1b5e20",
     "name": "Noxarys",
     "verified": true,
     "description": "سازنده آزمایشی"
@@ -387,7 +497,7 @@
    "screenshots": [
     "https://picsum.photos/seed/studymate0/360/640",
     "https://picsum.photos/seed/studymate1/360/640",
-    "https://picsum.photos/seed/studymate2/360/640"
+    "https://picsum.photos/seed/studymatew/640/360"
    ],
    "earlyAccess": true,
    "securityStatus": "تست",
