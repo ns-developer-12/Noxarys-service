@@ -12,9 +12,7 @@
         "verified": false,
         "description": "توسعه‌دهنده نرم‌افزارهای آموزشی و ابزارهای برنامه‌نویسی."
       },
-      "description": "بهترین برنامه کدنویسی پایتون برای اندروید را تجربه کنید! این IDE قوی به شما کمک می‌کند تا به‌راحتی یاد بگیرید، کد بنویسید و پروژه‌های خود را بسازید. با ترکیب ویژگی‌های بهترین ابزارها مانند PyCharm و VS Code، این برنامه برای علاقه‌مندان به پایتون ضروری است
-
-",
+      "description": "یک محیط برنامه‌نویسی پایتون برای اندروید که به شما کمک می‌کند یاد بگیرید، کد بنویسید و پروژه‌های پایتون خود را اجرا کنید.",
       "category": "ابزارها",
       "type": "app",
       "rating": "4.2",
@@ -36,30 +34,22 @@
         "https://www.farsroid.com/wp-content/uploads/Pydroid-3-IDE-for-Python-3-10.jpg"
       ],
       "earlyAccess": false,
-      "securityStatus": "9/10",
+      "securityStatus": "تأییدنشده",
       "version": "8.3",
       "updatedAt": "2026-12-30",
       "size": "273 MB",
       "update": {
-        "enabled": true,
+        "enabled": false,
         "type": "zip",
         "latestVersion": "8.3",
         "latestVersionCode": 1,
-        "zipUrl": "https://www.dl.farsroid.com/ap/Pydroid-Unlocked-3-8.3-Arm64-v8a(www.farsroid.com).zip",
+        "zipUrl": "",
         "zipSha256": "",
         "packageName": "ru.iiec.pydroid3",
         "minSdk": 29,
         "releaseNotes": [
           "نسخه 8.3",
-          "PUMA 2.0 — بازطراحی کامل",
-          "رابط کاربری و ناوبری کاملاً جدید",
-          "جدید : برش و ویرایش تصاویر",
-          "جدید : تبدیل بین فرمت‌ها",
-          "جدید : قابلیت تطبیق با اندازه:,
-          "ارتقای گزینه‌های تغییر انداز",
-          "پشتیبانی از حساب کاربری",
-          "رفع چندین باگ و اعمال بهبودهای مختلف",
-          "فشرده‌ساز تصویر محبوب شما اکنون بهتر از همیشه است"
+          "محیط برنامه‌نویسی پایتون برای اندروید"
         ],
         "mandatory": false
       }
