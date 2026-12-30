@@ -1,524 +1,61 @@
 {
- "apps": [
-  {
-   "ageRating": "۳+",
-   "ageReasons": [
-    "محتوای مناسب این رده",
-    "بدون خرید درون‌برنامه‌ای"
-   ],
-   "badges": [
-    "امن‌ترین"
-   ],
-   "video": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
-   "id": "rocketrun",
-   "name": "RocketRun",
-   "packageName": "com.example.rocketrun",
-   "developer": {
-    "id": "testdev0",
-    "logo": "https://picsum.photos/seed/dev0/128",
-    "color": "#1b5e20",
-    "name": "Noxarys",
-    "verified": true,
-    "description": "سازنده آزمایشی"
-   },
-   "description": "RocketRun یک برنامه آزمایشی در دسته اکشن است. این متن برای امتحان کردن صفحه توضیحات نوشته شده و اطلاعات آن واقعی نیست.",
-   "category": "اکشن",
-   "rating": "4.7",
-   "icon": "https://picsum.photos/seed/rocketrun/256",
-   "banner": "https://picsum.photos/seed/rocketrunb/800/400",
-   "screenshots": [
-    "https://picsum.photos/seed/rocketrun0/360/640",
-    "https://picsum.photos/seed/rocketrun1/360/640",
-    "https://picsum.photos/seed/rocketrunw/640/360"
-   ],
-   "earlyAccess": false,
-   "securityStatus": "تست",
-   "version": "1.0",
-   "updatedAt": "2026-12-10",
-   "size": "85 MB",
-   "type": "game",
-   "update": {
-    "enabled": true,
-    "type": "zip",
-    "latestVersion": "1.0",
-    "latestVersionCode": 1,
-    "zipUrl": "https://www.dl.farsroid.com/game/Poppy-Playtime-Chapter-1-1.0.18(www.Farsroid.com).apk",
-    "zipSha256": "0000000000000000000000000000000000000000000000000000000000000000",
-    "packageName": "com.example.rocketrun",
-    "minSdk": 29,
-    "releaseNotes": [
-     "نسخه آزمایشی"
-    ],
-    "mandatory": false
-   }
-  },
-  {
-   "ageRating": "۷+",
-   "ageReasons": [
-    "محتوای مناسب این رده",
-    "بدون خرید درون‌برنامه‌ای"
-   ],
-   "badges": [
-    "باکیفیت‌ترین"
-   ],
-   "video": "",
-   "id": "puzzlebox",
-   "name": "PuzzleBox",
-   "packageName": "com.example.puzzlebox",
-   "developer": {
-    "id": "testdev1",
-    "logo": "https://picsum.photos/seed/dev1/128",
-    "color": "#0d47a1",
-    "name": "BlueCat",
-    "verified": false,
-    "description": "سازنده آزمایشی"
-   },
-   "description": "PuzzleBox یک برنامه آزمایشی در دسته پازل است. این متن برای امتحان کردن صفحه توضیحات نوشته شده و اطلاعات آن واقعی نیست.",
-   "category": "پازل",
-   "rating": "4.3",
-   "icon": "https://picsum.photos/seed/puzzlebox/256",
-   "banner": "",
-   "screenshots": [
-    "https://picsum.photos/seed/puzzlebox0/360/640",
-    "https://picsum.photos/seed/puzzlebox1/360/640",
-    "https://picsum.photos/seed/puzzleboxw/640/360"
-   ],
-   "earlyAccess": false,
-   "securityStatus": "تست",
-   "version": "1.0",
-   "updatedAt": "2026-12-11",
-   "size": "42 MB",
-   "type": "game",
-   "update": {
-    "enabled": true,
-    "type": "zip",
-    "latestVersion": "1.0",
-    "latestVersionCode": 1,
-    "zipUrl": "https://example.com/puzzlebox.zip",
-    "zipSha256": "0000000000000000000000000000000000000000000000000000000000000000",
-    "packageName": "com.example.puzzlebox",
-    "minSdk": 29,
-    "releaseNotes": [
-     "نسخه آزمایشی"
-    ],
-    "mandatory": false
-   }
-  },
-  {
-   "ageRating": "۱۲+",
-   "ageReasons": [
-    "محتوای مناسب این رده",
-    "بدون خرید درون‌برنامه‌ای"
-   ],
-   "badges": [
-    "پرطرفدار"
-   ],
-   "video": "",
-   "id": "speedcar",
-   "name": "SpeedCar",
-   "packageName": "com.example.speedcar",
-   "developer": {
-    "id": "testdev2",
-    "logo": "https://picsum.photos/seed/dev2/128",
-    "color": "#4a148c",
-    "name": "Pars Studio",
-    "verified": false,
-    "description": "سازنده آزمایشی"
-   },
-   "description": "SpeedCar یک برنامه آزمایشی در دسته مسابقه‌ای است. این متن برای امتحان کردن صفحه توضیحات نوشته شده و اطلاعات آن واقعی نیست.",
-   "category": "مسابقه‌ای",
-   "rating": "4.5",
-   "icon": "https://picsum.photos/seed/speedcar/256",
-   "banner": "https://picsum.photos/seed/speedcarb/800/400",
-   "screenshots": [
-    "https://picsum.photos/seed/speedcar0/360/640",
-    "https://picsum.photos/seed/speedcar1/360/640",
-    "https://picsum.photos/seed/speedcarw/640/360"
-   ],
-   "earlyAccess": false,
-   "securityStatus": "تست",
-   "version": "1.0",
-   "updatedAt": "2026-12-12",
-   "size": "210 MB",
-   "type": "game",
-   "update": {
-    "enabled": true,
-    "type": "zip",
-    "latestVersion": "1.0",
-    "latestVersionCode": 1,
-    "zipUrl": "https://example.com/speedcar.zip",
-    "zipSha256": "0000000000000000000000000000000000000000000000000000000000000000",
-    "packageName": "com.example.speedcar",
-    "minSdk": 29,
-    "releaseNotes": [
-     "نسخه آزمایشی"
-    ],
-    "mandatory": false
-   }
-  },
-  {
-   "ageRating": "۳+",
-   "ageReasons": [
-    "محتوای مناسب این رده",
-    "بدون خرید درون‌برنامه‌ای"
-   ],
-   "badges": [
-    "امن‌ترین"
-   ],
-   "video": "",
-   "id": "farmland",
-   "name": "FarmLand",
-   "packageName": "com.example.farmland",
-   "developer": {
-    "id": "testdev0",
-    "logo": "https://picsum.photos/seed/dev0/128",
-    "color": "#1b5e20",
-    "name": "Noxarys",
-    "verified": true,
-    "description": "سازنده آزمایشی"
-   },
-   "description": "FarmLand یک برنامه آزمایشی در دسته شبیه‌سازی است. این متن برای امتحان کردن صفحه توضیحات نوشته شده و اطلاعات آن واقعی نیست.",
-   "category": "شبیه‌سازی",
-   "rating": "4.1",
-   "icon": "https://picsum.photos/seed/farmland/256",
-   "banner": "",
-   "screenshots": [
-    "https://picsum.photos/seed/farmland0/360/640",
-    "https://picsum.photos/seed/farmland1/360/640",
-    "https://picsum.photos/seed/farmlandw/640/360"
-   ],
-   "earlyAccess": true,
-   "securityStatus": "تست",
-   "version": "1.0",
-   "updatedAt": "2026-12-13",
-   "size": "130 MB",
-   "type": "game",
-   "update": {
-    "enabled": true,
-    "type": "zip",
-    "latestVersion": "1.0",
-    "latestVersionCode": 1,
-    "zipUrl": "https://example.com/farmland.zip",
-    "zipSha256": "0000000000000000000000000000000000000000000000000000000000000000",
-    "packageName": "com.example.farmland",
-    "minSdk": 29,
-    "releaseNotes": [
-     "نسخه آزمایشی"
-    ],
-    "mandatory": false
-   }
-  },
-  {
-   "ageRating": "۷+",
-   "ageReasons": [
-    "محتوای مناسب این رده",
-    "بدون خرید درون‌برنامه‌ای"
-   ],
-   "badges": [
-    "باکیفیت‌ترین"
-   ],
-   "video": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
-   "id": "chessking",
-   "name": "ChessKing",
-   "packageName": "com.example.chessking",
-   "developer": {
-    "id": "testdev1",
-    "logo": "https://picsum.photos/seed/dev1/128",
-    "color": "#0d47a1",
-    "name": "BlueCat",
-    "verified": false,
-    "description": "سازنده آزمایشی"
-   },
-   "description": "ChessKing یک برنامه آزمایشی در دسته فکری است. این متن برای امتحان کردن صفحه توضیحات نوشته شده و اطلاعات آن واقعی نیست.",
-   "category": "فکری",
-   "rating": "4.8",
-   "icon": "https://picsum.photos/seed/chessking/256",
-   "banner": "",
-   "screenshots": [
-    "https://picsum.photos/seed/chessking0/360/640",
-    "https://picsum.photos/seed/chessking1/360/640",
-    "https://picsum.photos/seed/chesskingw/640/360"
-   ],
-   "earlyAccess": false,
-   "securityStatus": "تست",
-   "version": "1.0",
-   "updatedAt": "2026-12-14",
-   "size": "25 MB",
-   "type": "game",
-   "update": {
-    "enabled": true,
-    "type": "zip",
-    "latestVersion": "1.0",
-    "latestVersionCode": 1,
-    "zipUrl": "https://example.com/chessking.zip",
-    "zipSha256": "0000000000000000000000000000000000000000000000000000000000000000",
-    "packageName": "com.example.chessking",
-    "minSdk": 29,
-    "releaseNotes": [
-     "نسخه آزمایشی"
-    ],
-    "mandatory": false
-   }
-  },
-  {
-   "ageRating": "۱۲+",
-   "ageReasons": [
-    "محتوای مناسب این رده",
-    "بدون خرید درون‌برنامه‌ای"
-   ],
-   "badges": [
-    "پرطرفدار"
-   ],
-   "video": "",
-   "id": "notely",
-   "name": "Notely",
-   "packageName": "com.example.notely",
-   "developer": {
-    "id": "testdev2",
-    "logo": "https://picsum.photos/seed/dev2/128",
-    "color": "#4a148c",
-    "name": "Pars Studio",
-    "verified": false,
-    "description": "سازنده آزمایشی"
-   },
-   "description": "Notely یک برنامه آزمایشی در دسته ابزارها است. این متن برای امتحان کردن صفحه توضیحات نوشته شده و اطلاعات آن واقعی نیست.",
-   "category": "ابزارها",
-   "rating": "4.6",
-   "icon": "https://picsum.photos/seed/notely/256",
-   "banner": "https://picsum.photos/seed/notelyb/800/400",
-   "screenshots": [
-    "https://picsum.photos/seed/notely0/360/640",
-    "https://picsum.photos/seed/notely1/360/640",
-    "https://picsum.photos/seed/notelyw/640/360"
-   ],
-   "earlyAccess": false,
-   "securityStatus": "تست",
-   "version": "1.0",
-   "updatedAt": "2026-12-15",
-   "size": "12 MB",
-   "type": "app",
-   "update": {
-    "enabled": true,
-    "type": "zip",
-    "latestVersion": "1.0",
-    "latestVersionCode": 1,
-    "zipUrl": "https://example.com/notely.zip",
-    "zipSha256": "0000000000000000000000000000000000000000000000000000000000000000",
-    "packageName": "com.example.notely",
-    "minSdk": 29,
-    "releaseNotes": [
-     "نسخه آزمایشی"
-    ],
-    "mandatory": false
-   }
-  },
-  {
-   "ageRating": "۳+",
-   "ageReasons": [
-    "محتوای مناسب این رده",
-    "بدون خرید درون‌برنامه‌ای"
-   ],
-   "badges": [
-    "امن‌ترین"
-   ],
-   "video": "",
-   "id": "photofun",
-   "name": "PhotoFun",
-   "packageName": "com.example.photofun",
-   "developer": {
-    "id": "testdev0",
-    "logo": "https://picsum.photos/seed/dev0/128",
-    "color": "#1b5e20",
-    "name": "Noxarys",
-    "verified": true,
-    "description": "سازنده آزمایشی"
-   },
-   "description": "PhotoFun یک برنامه آزمایشی در دسته عکاسی است. این متن برای امتحان کردن صفحه توضیحات نوشته شده و اطلاعات آن واقعی نیست.",
-   "category": "عکاسی",
-   "rating": "4.2",
-   "icon": "https://picsum.photos/seed/photofun/256",
-   "banner": "",
-   "screenshots": [
-    "https://picsum.photos/seed/photofun0/360/640",
-    "https://picsum.photos/seed/photofun1/360/640",
-    "https://picsum.photos/seed/photofunw/640/360"
-   ],
-   "earlyAccess": false,
-   "securityStatus": "تست",
-   "version": "1.0",
-   "updatedAt": "2026-12-16",
-   "size": "38 MB",
-   "type": "app",
-   "update": {
-    "enabled": true,
-    "type": "zip",
-    "latestVersion": "1.0",
-    "latestVersionCode": 1,
-    "zipUrl": "https://example.com/photofun.zip",
-    "zipSha256": "0000000000000000000000000000000000000000000000000000000000000000",
-    "packageName": "com.example.photofun",
-    "minSdk": 29,
-    "releaseNotes": [
-     "نسخه آزمایشی"
-    ],
-    "mandatory": false
-   }
-  },
-  {
-   "ageRating": "۷+",
-   "ageReasons": [
-    "محتوای مناسب این رده",
-    "بدون خرید درون‌برنامه‌ای"
-   ],
-   "badges": [
-    "باکیفیت‌ترین"
-   ],
-   "video": "",
-   "id": "musicwave",
-   "name": "MusicWave",
-   "packageName": "com.example.musicwave",
-   "developer": {
-    "id": "testdev1",
-    "logo": "https://picsum.photos/seed/dev1/128",
-    "color": "#0d47a1",
-    "name": "BlueCat",
-    "verified": false,
-    "description": "سازنده آزمایشی"
-   },
-   "description": "MusicWave یک برنامه آزمایشی در دسته موسیقی است. این متن برای امتحان کردن صفحه توضیحات نوشته شده و اطلاعات آن واقعی نیست.",
-   "category": "موسیقی",
-   "rating": "4.4",
-   "icon": "https://picsum.photos/seed/musicwave/256",
-   "banner": "https://picsum.photos/seed/musicwaveb/800/400",
-   "screenshots": [
-    "https://picsum.photos/seed/musicwave0/360/640",
-    "https://picsum.photos/seed/musicwave1/360/640",
-    "https://picsum.photos/seed/musicwavew/640/360"
-   ],
-   "earlyAccess": false,
-   "securityStatus": "تست",
-   "version": "1.0",
-   "updatedAt": "2026-12-17",
-   "size": "27 MB",
-   "type": "app",
-   "update": {
-    "enabled": true,
-    "type": "zip",
-    "latestVersion": "1.0",
-    "latestVersionCode": 1,
-    "zipUrl": "https://example.com/musicwave.zip",
-    "zipSha256": "0000000000000000000000000000000000000000000000000000000000000000",
-    "packageName": "com.example.musicwave",
-    "minSdk": 29,
-    "releaseNotes": [
-     "نسخه آزمایشی"
-    ],
-    "mandatory": false
-   }
-  },
-  {
-   "ageRating": "۱۲+",
-   "ageReasons": [
-    "محتوای مناسب این رده",
-    "بدون خرید درون‌برنامه‌ای"
-   ],
-   "badges": [
-    "پرطرفدار"
-   ],
-   "video": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
-   "id": "weathernow",
-   "name": "WeatherNow",
-   "packageName": "com.example.weathernow",
-   "developer": {
-    "id": "testdev2",
-    "logo": "https://picsum.photos/seed/dev2/128",
-    "color": "#4a148c",
-    "name": "Pars Studio",
-    "verified": false,
-    "description": "سازنده آزمایشی"
-   },
-   "description": "WeatherNow یک برنامه آزمایشی در دسته آب‌وهوا است. این متن برای امتحان کردن صفحه توضیحات نوشته شده و اطلاعات آن واقعی نیست.",
-   "category": "آب‌وهوا",
-   "rating": "4.0",
-   "icon": "https://picsum.photos/seed/weathernow/256",
-   "banner": "",
-   "screenshots": [
-    "https://picsum.photos/seed/weathernow0/360/640",
-    "https://picsum.photos/seed/weathernow1/360/640",
-    "https://picsum.photos/seed/weathernoww/640/360"
-   ],
-   "earlyAccess": false,
-   "securityStatus": "تست",
-   "version": "1.0",
-   "updatedAt": "2026-12-18",
-   "size": "9 MB",
-   "type": "app",
-   "update": {
-    "enabled": true,
-    "type": "zip",
-    "latestVersion": "1.0",
-    "latestVersionCode": 1,
-    "zipUrl": "https://example.com/weathernow.zip",
-    "zipSha256": "0000000000000000000000000000000000000000000000000000000000000000",
-    "packageName": "com.example.weathernow",
-    "minSdk": 29,
-    "releaseNotes": [
-     "نسخه آزمایشی"
-    ],
-    "mandatory": false
-   }
-  },
-  {
-   "ageRating": "۳+",
-   "ageReasons": [
-    "محتوای مناسب این رده",
-    "بدون خرید درون‌برنامه‌ای"
-   ],
-   "badges": [
-    "امن‌ترین"
-   ],
-   "video": "",
-   "id": "studymate",
-   "name": "StudyMate",
-   "packageName": "com.example.studymate",
-   "developer": {
-    "id": "testdev0",
-    "logo": "https://picsum.photos/seed/dev0/128",
-    "color": "#1b5e20",
-    "name": "Noxarys",
-    "verified": true,
-    "description": "سازنده آزمایشی"
-   },
-   "description": "StudyMate یک برنامه آزمایشی در دسته آموزش است. این متن برای امتحان کردن صفحه توضیحات نوشته شده و اطلاعات آن واقعی نیست.",
-   "category": "آموزش",
-   "rating": "4.9",
-   "icon": "https://picsum.photos/seed/studymate/256",
-   "banner": "",
-   "screenshots": [
-    "https://picsum.photos/seed/studymate0/360/640",
-    "https://picsum.photos/seed/studymate1/360/640",
-    "https://picsum.photos/seed/studymatew/640/360"
-   ],
-   "earlyAccess": true,
-   "securityStatus": "تست",
-   "version": "1.0",
-   "updatedAt": "2026-12-19",
-   "size": "18 MB",
-   "type": "app",
-   "update": {
-    "enabled": true,
-    "type": "zip",
-    "latestVersion": "1.0",
-    "latestVersionCode": 1,
-    "zipUrl": "https://example.com/studymate.zip",
-    "zipSha256": "0000000000000000000000000000000000000000000000000000000000000000",
-    "packageName": "com.example.studymate",
-    "minSdk": 29,
-    "releaseNotes": [
-     "نسخه آزمایشی"
-    ],
-    "mandatory": false
-   }
-  }
- ]
+  "apps": [
+    {
+      "id": "pydroid3",
+      "name": "Pydroid 3",
+      "packageName": "ru.iiec.pydroid3",
+      "developer": {
+        "id": "iiec",
+        "name": "IIEC",
+        "logo": "",
+        "color": "#3776AB",
+        "verified": false,
+        "description": "توسعه‌دهنده نرم‌افزارهای آموزشی و ابزارهای برنامه‌نویسی."
+      },
+      "description": "بهترین برنامه کدنویسی پایتون برای اندروید را تجربه کنید! این IDE قوی به شما کمک می‌کند تا به‌راحتی یاد بگیرید، کد بنویسید و پروژه‌های خود را بسازید. با ترکیب ویژگی‌های بهترین ابزارها مانند PyCharm و VS Code، این برنامه برای علاقه‌مندان به پایتون ضروری است.
+
+",
+      "category": "ابزارها",
+      "type": "app",
+      "rating": "4.2",
+      "ageRating": "۱۰+",
+      "ageReasons": [
+        "مناسب برای افراد بالای ۱۰ سال",
+        "دارای خرید درون‌برنامه‌ای"
+      ],
+      "badges": [
+        "برترین برنامه"
+      ],
+      "icon": "https://s6.uupload.ir/files/pydroid-3-ide-for-python-3-logo-150x150_3og4l.png",
+      "banner": "",
+      "video": "",
+      "screenshots": [
+        "https://www.farsroid.com/wp-content/uploads/Pydroid-3-IDE-for-Python-3-3.jpg",
+        "https://www.farsroid.com/wp-content/uploads/Pydroid-3-IDE-for-Python-3-2.jpg",
+        "https://www.farsroid.com/wp-content/uploads/Pydroid-3-IDE-for-Python-3-1.jpg",
+        "https://www.farsroid.com/wp-content/uploads/Pydroid-3-IDE-for-Python-3-10.jpg"
+      ],
+      "earlyAccess": false,
+      "securityStatus": "9/10",
+      "version": "8.3",
+      "updatedAt": "2026-12-30",
+      "size": "273 MB",
+      "update": {
+        "enabled": false,
+        "type": "zip",
+        "latestVersion": "8.3",
+        "latestVersionCode": 1,
+        "zipUrl": "https://www.dl.farsroid.com/ap/Pydroid-Unlocked-3-8.3-Arm64-v8a(www.farsroid.com).zip",
+        "zipSha256": "",
+        "packageName": "ru.iiec.pydroid3",
+        "minSdk": 29,
+        "releaseNotes": [
+          "نسخه 8.3",
+          "محیط برنامه‌نویسی پایتون",
+          "امکان اجرای کدهای Python"
+        ],
+        "mandatory": false
+      }
+    }
+  ]
 }
