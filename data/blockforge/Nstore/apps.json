@@ -71,7 +71,7 @@
       "addedAt": "2026-12-31"
     }
   ],
-  "events": [hello],
+  "events": ["hello"],
   "collections": [
     {
       "title": "ابزارهای برنامه‌نویسی",
