@@ -60,7 +60,7 @@
           "رفع چندین باگ و اعمال بهبودهای مختلف",
           "فشرده‌ساز تصویر محبوب شما اکنون بهتر از همیشه است"
         ],
-        "mandatory": false,
+        "mandatory": true,
         "apkPath": "",
         "apkSha256": "",
         "versionName": "8.3",
@@ -71,7 +71,7 @@
       "addedAt": "2026-12-31"
     }
   ],
-  "events": ["hello"],
+  "events": [],
   "collections": [
     {
       "title": "ابزارهای برنامه‌نویسی",
