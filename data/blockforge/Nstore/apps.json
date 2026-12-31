@@ -44,7 +44,7 @@
         "type": "zip",
         "latestVersion": "8.3",
         "latestVersionCode": 83,
-        "zipUrl": "",
+        "zipUrl": "https://www.dl.farsroid.com/ap/Pydroid-Unlocked-3-8.3-Arm64-v8a(www.farsroid.com).zip",
         "zipSha256": "",
         "packageName": "ru.iiec.pydroid3",
         "minSdk": 29,
