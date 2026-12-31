@@ -60,7 +60,7 @@
           "رفع چندین باگ و اعمال بهبودهای مختلف",
           "فشرده‌ساز تصویر محبوب شما اکنون بهتر از همیشه است"
         ],
-        "mandatory": true,
+        "mandatory": installed,
         "apkPath": "",
         "apkSha256": "",
         "versionName": "8.3",
