@@ -103,6 +103,71 @@
       "apps": [
         "pydroid3"
       ]
-    }
+    },
+{
+  "id": "termux",
+  "name": "Termux",
+  "packageName": "com.termux",
+  "developer": {
+    "id": "fredrik_fornwall",
+    "name": "Fredrik Fornwall",
+    "logo": "https://example.com/termux_logo.png",
+    "color": "#00FF00",
+    "verified": false,
+    "description": "توسعه‌دهنده محیط‌های شبیه‌ساز ترمینال و ابزارهای لینوکسی.",
+    "banner": ""
+  },
+  "isVerified": false,
+  "isFeatured": true,
+  "priority": 2,
+  "description": "ترموکس عنوان شبیه ساز ترمینال لینوکس در اندروید می باشد که توسط Fredrik Fornwall توسعه و در مارکت بزرگ گوگل پلی منتشر شده است. رویای بسیاری از ما کد نویسی و داشتن تسلط کافی بر تست های نفوذ و از بین بردن دیوار های امنیتی مختلف است! اگر اندکی در ارتباط با هک و یا کد نویسی های خاص و تست های نفوذ مطالعه داشته باشید قطعا خواهید دانست که برای چنین کار هایی ما در سیستم عامل هایی نظیر ویندوز نمی توانیم فعالیت خاصی را انجام دهیم. لازمه تمامی موارد ذکر شده دسترسی داشتن به سیستم عامل لینوکس است. بدون شک لینوکس یکی از قدرتمند ترین گزینه های موجود برای کد نویسی های خاص و سطح بالا می باشد. قطعا برخی از شما نیز شروع کار با لینوکس را در رایانه هایی قدیمی تجربه کرده اید! اما امروزه شرایط تغییر کرده و علاقه مندان به این سیستم عامل می توانند به سادگی در رایانه هایی قدرتمند شروع به کد نویسی و انجام فعالیت هایی خاص کنند.\n\nیکی از مهم ترین ویژگی هایی که باعث محبوبیت Termux در بین کاربران اندرویدی شده است، توانایی های آن برای انجام تست های نفوذ می باشد. مجموعه پکیج هایی که توسط ترموکس برای تست نفوذ در اختیار کاربران قرار داده می شود بسیار گسترده بوده و به راحتی می توانید از آن ها استفاده کنید. با این وجود برخی از این ابزار برای اجرای صحیح نیاز به دسترسی روت دارند. در این مورد آموزش های متنوعی در یوتیوب قرار دارد که با مشاهده شان می توانید دسترسی روت را به ترموکس داده و کارایی و ویژگی هایش را چندین برابر افزایش دهید.",
+  "category": "ابزارها",
+  "type": "app",
+  "rating": "4.8",
+  "ageRating": "همه سنین",
+  "ageReasons": [],
+  "badges": [
+    "برگزیده توسط تیم ناکساریس"
+  ],
+  "icon": "https://example.com/termux_icon.png",
+  "banner": "",
+  "video": "",
+  "screenshots": [
+    "https://www.farsroid.com/wp-content/uploads/Termux-05-1.webp",
+    "https://www.farsroid.com/wp-content/uploads/Termux-04-1.webp",
+    "https://www.farsroid.com/wp-content/uploads/Termux-02-1.webp",
+    "https://www.farsroid.com/wp-content/uploads/Termux-01-1.webp"
+  ],
+  "earlyAccess": false,
+  "securityStatus": "10/10",
+  "version": "0.54.1",
+  "updatedAt": "2024-05-20",
+  "size": "4 MB",
+  "update": {
+    "enabled": true,
+    "type": "apk",
+    "latestVersion": "0.54.1",
+    "latestVersionCode": 541,
+    "zipUrl": "https://www.dl.farsroid.com/ap/Termux-f-droid-0.54.1(www.farsroid.com).apk",
+    "zipSha256": "",
+    "packageName": "com.termux",
+    "minSdk": 21,
+    "releaseNotes": [
+      "نسخه 0.54.1",
+      "بهبود پایداری در محیط‌های مختلف",
+      "به‌روزرسانی بسته‌های داخلی"
+    ],
+    "mandatory": false,
+    "apkPath": "",
+    "apkSha256": "",
+    "versionName": "0.54.1",
+    "versionCode": 541,
+    "fileSize": 4194304
+  },
+  "events": [],
+  "downloads": "5M+",
+  "addedAt": "2024-05-20"
+}
+
   ]
 }
