@@ -120,7 +120,7 @@
       "securityStatus": "10/10",
       "version": "0.118.3",
       "updatedAt": "2026-01-01",
-      "size": "113 MB",
+      "size": "113.9 MB",
       "update": {
         "enabled": true,
         "type": "apk",
@@ -141,7 +141,7 @@
         "apkSha256": "",
         "versionName": "0.118.3",
         "versionCode": 1002,
-        "fileSize": 118489088
+        "fileSize": 119433216
       },
       "events": [
         {
