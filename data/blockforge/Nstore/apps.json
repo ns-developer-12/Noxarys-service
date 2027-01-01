@@ -4,16 +4,19 @@
       "id": "pydroid3",
       "name": "Pydroid 3",
       "packageName": "ru.iiec.pydroid3",
+      "isVerified": true,
+      "isFeatured": true,
+      "priority": 1,
       "developer": {
         "id": "iiec",
         "name": "IIEC",
-        "logo": "",
+        "logo": "https://s6.uupload.ir/files/iiec_logo.png",
         "color": "#3776AB",
-        "verified": false,
+        "verified": true,
         "description": "توسعه‌دهنده نرم‌افزارهای آموزشی و ابزارهای برنامه‌نویسی.",
         "banner": ""
       },
-      "description": "بهترین برنامه کدنویسی پایتون برای اندروید را تجربه کنید! این IDE قوی به شما کمک می‌کند تا به‌راحتی یاد بگیرید، کد بنویسید و پروژه‌های خود را بسازید. با ترکیب ویژگی‌های بهترین ابزارها مانند PyCharm و VS Code، این برنامه برای علاقه‌مندان به پایتون ضروری است\n\n",
+      "description": "بهترین برنامه کدنویسی پایتون برای اندروید را تجربه کنید! این IDE قوی به شما کمک می‌کند تا به‌راحتی یاد بگیرید، کد بنویسید و پروژه‌های خود را بسازید. با ترکیب ویژگی‌های بهترین ابزارها مانند PyCharm و VS Code، این برنامه برای علاقه‌مندان به پایتون ضروری است.",
       "category": "ابزارها",
       "type": "app",
       "rating": "4.2",
@@ -23,7 +26,8 @@
         "دارای خرید درون‌برنامه‌ای"
       ],
       "badges": [
-        "برترین برنامه"
+        "برترین برنامه",
+        "برگزیده توسط تیم ناکساریس"
       ],
       "icon": "https://s6.uupload.ir/files/pydroid-3-ide-for-python-3-logo-150x150_3og4l.png",
       "banner": "",
@@ -64,17 +68,38 @@
         "apkPath": "",
         "apkSha256": "",
         "versionName": "8.3",
-        "versionCode": 83,
+        "versionCode": 0,
         "fileSize": 0
       },
-      "downloads": "",
+      "events": [
+        {
+          "title": "آپدیت ویژه نسخه Unlocked",
+          "description": "همین حالا نسخه باز شده را دریافت کنید",
+          "type": "update_event",
+          "date": "2026-12-31"
+        }
+      ],
+      "downloads": "1M+",
       "addedAt": "2026-12-31"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "event_001",
+      "title":"رویداد ویژه زمستان",
+      "description": "برخی از بهترین اپلیکیشن‌ها با تخفیف!",
+      "banner": "https://example.com/event_banner.jpg"
+    }
+  ],
   "collections": [
     {
       "title": "ابزارهای برنامه‌نویسی",
+      "apps": [
+        "pydroid3"
+      ]
+    },
+    {
+      "title": "برگزیده تیم ناکساریس",
       "apps": [
         "pydroid3"
       ]
