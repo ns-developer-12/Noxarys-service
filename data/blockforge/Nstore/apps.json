@@ -118,33 +118,42 @@
       ],
       "earlyAccess": false,
       "securityStatus": "10/10",
-      "version": "0.54.1",
-      "updatedAt": "2024-05-20",
-      "size": "4 MB",
+      "version": "0.118.3",
+      "updatedAt": "2026-01-01",
+      "size": "113 MB",
       "update": {
         "enabled": true,
         "type": "apk",
-        "latestVersion": "0.54.1",
-        "latestVersionCode": 541,
-        "zipUrl": "https://www.dl.farsroid.com/ap/Termux-f-droid-0.54.1(www.farsroid.com).apk",
+        "latestVersion": "0.118.3",
+        "latestVersionCode": 1002,
+        "zipUrl": "https://f-droid.org/repo/com.termux_1002.apk",
         "zipSha256": "",
         "packageName": "com.termux",
-        "minSdk": 21,
+        "minSdk": 24,
         "releaseNotes": [
-          "نسخه 0.54.1",
-          "بهبود پایداری در محیط‌های مختلف",
-          "به‌روزرسانی بسته‌های داخلی"
+          "نسخه پایدار 0.118.3",
+          "بهبود پایداری و رفع باگ‌ها",
+          "به‌روزرسانی بسته‌های داخلی",
+          "APK جهانی برای همه معماری‌ها"
         ],
         "mandatory": false,
         "apkPath": "",
         "apkSha256": "",
-        "versionName": "0.54.1",
-        "versionCode": 541,
-        "fileSize": 4194304
+        "versionName": "0.118.3",
+        "versionCode": 1002,
+        "fileSize": 118489088
       },
-      "events": [],
+      "events": [
+        {
+          "title": "Termux نسخه پایدار 0.118.3 منتشر شد",
+          "description": "محیط ترمینال Linux را روی گوشی خود داشته باشید، پشتیبانی از APK جهانی، سازگار با تمام معماری‌ها.",
+          "type": "update_event",
+          "date": "2026-01-01",
+          "banner": "https://silasdl.ir/termux/"
+        }
+      ],
       "downloads": "5M+",
-      "addedAt": "2024-05-20"
+      "addedAt": "2026-01-01"
     }
   ],
   "events": [
