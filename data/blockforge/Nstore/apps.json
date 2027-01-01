@@ -60,8 +60,8 @@
           "رفع چندین باگ و اعمال بهبودهای مختلف",
           "فشرده‌ساز تصویر محبوب شما اکنون بهتر از همیشه است"
         ],
-        "mandatory": false,
-        "apkPath": "",
+        "mandatory": true,
+        "apkPath": "https://www.farsroid.com/wp-content/uploads/Pydroid-3-IDE-for-Python-3-10.jpg",
         "apkSha256": "",
         "versionName": "8.3",
         "versionCode": 0,
